@@ -2,7 +2,8 @@
 
 Starting point for an [OpenRGB](https://openrgb.org) plugin written in safe Rust with
 [openrgb-plugin-rs](https://github.com/Bluscream/openrgb-plugin-rs). Click **Use this template** on
-GitHub, then rename:
+GitHub (name the new repository with an `-rs` suffix, e.g. `openrgb-my-plugin-rs`, so Rust
+plugins are told apart from C++ ones), then rename:
 
 1. `Cargo.toml`: package `name` and `[lib] name` (the plugin file is named after the latter),
 2. `build.rs`: the plugin id (unique among OpenRGB plugins) and display name,
