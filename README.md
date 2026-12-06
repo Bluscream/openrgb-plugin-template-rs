@@ -1,3 +1,15 @@
+<p align="center"><img src="docs/banner.png" alt="OpenRGB Rust plugin template" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/Bluscream/openrgb-plugin-template-rs/releases/latest"><img src="https://img.shields.io/github/v/release/Bluscream/openrgb-plugin-template-rs" alt="Latest release"></a>
+  <a href="https://github.com/Bluscream/openrgb-plugin-template-rs/releases"><img src="https://img.shields.io/github/downloads/Bluscream/openrgb-plugin-template-rs/total" alt="Downloads"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Bluscream/openrgb-plugin-template-rs" alt="Licence"></a>
+  <a href="https://github.com/Bluscream/openrgb-plugin-template-rs/commits/main"><img src="https://img.shields.io/github/last-commit/Bluscream/openrgb-plugin-template-rs" alt="Last commit"></a>
+  <a href="https://www.rust-lang.org"><img src="https://img.shields.io/badge/Rust-2024_edition-CE422B?logo=rust" alt="Rust"></a>
+  <a href="https://openrgb.org"><img src="https://img.shields.io/badge/OpenRGB_plugin_API-5-5B2C83" alt="OpenRGB plugin API 5"></a>
+  <a href="#install"><img src="https://img.shields.io/badge/platform-Windows_x64_(Linux_pending)-0078D6" alt="Platform: Windows x64, Linux pending"></a>
+</p>
+
 # OpenRGB Rust plugin template
 
 Starting point for an [OpenRGB](https://openrgb.org) plugin written in safe Rust with
