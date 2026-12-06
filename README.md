@@ -20,6 +20,9 @@ with the template plugin built for Windows x64.
 The template plugin adds a virtual 8-LED strip, logs colour changes made in OpenRGB, and has a tab
 with a text field that is saved in OpenRGB's settings.
 
+> [!NOTE]
+> This project was written largely by AI coding agents (Anthropic's Claude) under the maintainer's direction and review. It is tested (see the test sections), but expect rough edges; issues and reports are welcome.
+
 ## Install
 
 The template's own plugin, from the latest release (Windows x64 builds only so far; on other systems the script
