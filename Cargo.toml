@@ -2,10 +2,10 @@
 # Rename: crate name, [lib] name (= the plugin file name) and the ids in build.rs / src/lib.rs.
 name = "openrgb-my-plugin"
 description = "An OpenRGB plugin written in Rust"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2024"
 rust-version = "1.88"
-license = "GPL-2.0-or-later"
+license = "0BSD"
 publish = false
 
 [lib]
@@ -18,11 +18,11 @@ test = false
 doctest = false
 
 [dependencies]
-openrgb-plugin = { git = "https://github.com/Bluscream/openrgb-plugin-rs", tag = "v0.2.0" }
+openrgb-plugin = { git = "https://github.com/Bluscream/openrgb-plugin-rs", tag = "v0.2.1" }
 serde = { version = "1", features = ["derive"] }
 
 [build-dependencies]
-openrgb-plugin-build = { git = "https://github.com/Bluscream/openrgb-plugin-rs", tag = "v0.2.0" }
+openrgb-plugin-build = { git = "https://github.com/Bluscream/openrgb-plugin-rs", tag = "v0.2.1" }
 
 [lints.clippy]
 pedantic = { level = "warn", priority = -1 }
