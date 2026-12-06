@@ -23,6 +23,19 @@ with a text field that is saved in OpenRGB's settings.
 > [!NOTE]
 > This project was written largely by AI coding agents (Anthropic's Claude) under the maintainer's direction and review. It is tested (see the test sections), but expect rough edges; issues and reports are welcome.
 
+<details><summary><b>Click to show the screenshots</b></summary>
+
+<table>
+<tr><th colspan="2">Plugin tab</th></tr>
+<tr><td><img src="docs/screenshots/tab-my-plugin.png" alt="The template tab" width="400"><br>The template tab</td></tr>
+<tr><th colspan="2">OpenRGB</th></tr>
+<tr><td><img src="docs/screenshots/plugin-list.png" alt="The plugin's entry in Settings > Plugins" width="400"><br>The plugin's entry in Settings > Plugins</td></tr>
+</table>
+
+Regenerate with `pwsh tools/screenshots.ps1` after a release build. It runs a separate OpenRGB with a throwaway configuration and placeholder data (`tools/screenshots/`), so nothing personal shows up.
+
+</details>
+
 ## Install
 
 The template's own plugin, from the latest release (Windows x64 builds only so far; on other systems the script
@@ -58,21 +71,6 @@ into the plugins folder.
 
 In a plugin made from this template, change the repository, DLL and asset names at the top of
 `tools/install.ps1` and `tools/install.sh`.
-
-## Screenshots
-
-<details><summary><b>Click to show the screenshots</b></summary>
-
-<table>
-<tr><th colspan="2">Plugin tab</th></tr>
-<tr><td><img src="docs/screenshots/tab-my-plugin.png" alt="The template tab" width="400"><br>The template tab</td></tr>
-<tr><th colspan="2">OpenRGB</th></tr>
-<tr><td><img src="docs/screenshots/plugin-list.png" alt="The plugin's entry in Settings > Plugins" width="400"><br>The plugin's entry in Settings > Plugins</td></tr>
-</table>
-
-Regenerate with `pwsh tools/screenshots.ps1` after a release build. It runs a separate OpenRGB with a throwaway configuration and placeholder data (`tools/screenshots/`), so nothing personal shows up.
-
-</details>
 
 ## Build
 
