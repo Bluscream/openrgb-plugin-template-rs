@@ -59,6 +59,19 @@ into the plugins folder.
 In a plugin made from this template, change the repository, DLL and asset names at the top of
 `tools/install.ps1` and `tools/install.sh`.
 
+<details><summary>Screenshots</summary>
+
+<table>
+<tr><th colspan="2">Plugin tab</th></tr>
+<tr><td colspan="2"><img src="docs/screenshots/tab-my-plugin.png" alt="The template tab"><br>The template tab</td></tr>
+<tr><th colspan="2">Settings &gt; Plugins</th></tr>
+<tr><td colspan="2"><img src="docs/screenshots/plugin-list.png" alt="Plugin list entry"><br>The plugin's entry with its icon</td></tr>
+</table>
+
+Regenerate with `pwsh tools/screenshots.ps1` after a release build: it runs a separate OpenRGB with a throwaway configuration and placeholder settings.
+
+</details>
+
 ## Build
 
 Needs the MSVC Rust toolchain on Windows (GCC/Clang on Linux) and **Qt 6 matching your OpenRGB**
