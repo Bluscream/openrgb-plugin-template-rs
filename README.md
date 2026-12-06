@@ -59,7 +59,9 @@ into the plugins folder.
 In a plugin made from this template, change the repository, DLL and asset names at the top of
 `tools/install.ps1` and `tools/install.sh`.
 
-<details><summary>Screenshots</summary>
+## Screenshots
+
+<details><summary><b>Click to show the screenshots</b></summary>
 
 <table>
 <tr><th colspan="2">Plugin tab</th></tr>
