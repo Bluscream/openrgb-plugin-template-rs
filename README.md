@@ -81,6 +81,15 @@ into the plugins folder.
 In a plugin made from this template, change the repository, DLL and asset names at the top of
 `tools/install.ps1` and `tools/install.sh`.
 
+## Profiles
+
+Tick the plugin under "Include In Profile" when saving an OpenRGB profile and the saved
+greeting goes into the profile as `{"version":1,"greeting":"..."}`; loading the profile shows it
+in the tab and saves it as the plugin setting. Profiles without plugin data, from another
+version or edited into something invalid are ignored with a log line. `src/profile.rs` is the
+example to copy: keep credentials and connection details out of profiles (this one only stores
+the greeting).
+
 ## Build
 
 Needs the MSVC Rust toolchain on Windows (GCC/Clang on Linux) and **Qt 6 matching your OpenRGB**

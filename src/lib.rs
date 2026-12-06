@@ -1,11 +1,16 @@
 //! My OpenRGB plugin: one virtual LED strip and a small settings tab.
 
+mod profile;
+
+use profile::ProfileData;
+
 use openrgb_plugin::ui::{Event, Form, Item, Update};
 use openrgb_plugin::{
     Color, Device, DeviceHandler, DeviceSpec, DeviceType, Host, LogLevel, Plugin, PluginInfo,
     ZoneSpec, export_plugin,
 };
 use serde::{Deserialize, Serialize};
+use serde_json::Value;
 use std::sync::{Arc, Mutex, PoisonError};
 
 /// Stored in OpenRGB.json under the settings key from `PluginInfo`.
@@ -127,6 +132,49 @@ impl Plugin for MyPlugin {
             };
             host.update_ui(&Update::text("status", status));
         });
+    }
+
+    // --- Profiles ---------------------------------------------------------------------------
+    // Optional. OpenRGB calls these only for profiles saved with this plugin ticked under
+    // "Include In Profile". See `profile.rs` for the format and the rules.
+
+    /// A profile is about to load. Nothing to reset here; a plugin that runs effects could stop
+    /// them so the profile starts from a clean state.
+    fn on_profile_about_to_load(&self) {}
+
+    /// Applies the profile's greeting: shows it in the tab and persists it in OpenRGB.json, so
+    /// it survives a restart like a value saved from the tab.
+    fn on_profile_load(&self, data: Value) {
+        self.with_state(|host, _| match ProfileData::from_value(&data) {
+            Ok(profile) => {
+                let settings = Settings {
+                    greeting: profile.greeting,
+                };
+                if let Err(e) = host.save_settings(&settings) {
+                    host.log(
+                        LogLevel::Warning,
+                        format!("[My Plugin] profile not persisted: {e}"),
+                    );
+                }
+                host.update_ui(&Update::value("greeting", settings.greeting.clone()));
+                host.update_ui(&Update::text(
+                    "status",
+                    format!("From profile: {}", settings.greeting),
+                ));
+            }
+            // Profiles saved without this plugin, by an older version or edited by hand.
+            Err(e) => host.log(LogLevel::Info, format!("[My Plugin] profile ignored: {e}")),
+        });
+    }
+
+    /// Stores the saved greeting (not the unsaved text in the field) in the profile.
+    fn on_profile_save(&self) -> Value {
+        let mut value = Value::Null;
+        self.with_state(|host, _| {
+            let settings = host.settings::<Settings>().unwrap_or_default();
+            value = ProfileData::new(&settings.greeting).to_value();
+        });
+        value
     }
 }
 
