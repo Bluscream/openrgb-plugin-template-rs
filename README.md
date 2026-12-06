@@ -21,7 +21,7 @@ The template plugin adds a virtual 8-LED strip, logs colour changes made in Open
 with a text field that is saved in OpenRGB's settings.
 
 > [!NOTE]
-> This project was written largely by AI coding agents (Anthropic's Claude) under the maintainer's direction and review. It is tested (see the test sections), but expect rough edges; issues and reports are welcome.
+> This project was written largely by AI coding agents (Anthropic's Claude) under the maintainer's direction and review. It builds and runs as shown below, but expect rough edges; issues and reports are welcome.
 
 <details><summary><b>Click to show the screenshots</b></summary>
 
