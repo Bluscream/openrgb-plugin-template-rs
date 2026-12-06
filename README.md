@@ -26,10 +26,7 @@ with a text field that is saved in OpenRGB's settings.
 <details><summary><b>Click to show the screenshots</b></summary>
 
 <table>
-<tr><th colspan="2">Plugin tab</th></tr>
-<tr><td><img src="docs/screenshots/tab-my-plugin.png" alt="The template tab" width="400"><br>The template tab</td></tr>
-<tr><th colspan="2">OpenRGB</th></tr>
-<tr><td><img src="docs/screenshots/plugin-list.png" alt="The plugin's entry in Settings > Plugins" width="400"><br>The plugin's entry in Settings > Plugins</td></tr>
+<tr><td width="50%" valign="top"><sub>Plugin tab</sub><br><b>The template tab</b><br><a href="docs/screenshots/tab-my-plugin.png"><img src="docs/screenshots/tab-my-plugin.png" alt="The template tab" width="100%"></a></td><td width="50%" valign="top"><sub>OpenRGB</sub><br><b>The plugin's entry in Settings > Plugins</b><br><a href="docs/screenshots/plugin-list.png"><img src="docs/screenshots/plugin-list.png" alt="The plugin's entry in Settings > Plugins" width="100%"></a></td></tr>
 </table>
 
 Regenerate with `pwsh tools/screenshots.ps1` after a release build. It runs a separate OpenRGB with a throwaway configuration and placeholder data (`tools/screenshots/`), so nothing personal shows up.
